@@ -1,0 +1,9 @@
+{
+  "id": "c7bd2326-9541-4120-a9dc-60b3c8031651",
+  "name": "TriviaPOD Chip Info",
+  "description": "Print the ESP32-S3 revision, radio features, flash size and free heap. This ESP-IDF chip example runs without the proprietary TriviaPOD game or peripheral drivers.",
+  "boards": [
+    "m5stack/triviapod"
+  ],
+  "upstream": "https://github.com/espressif/esp-idf/blob/v5.4.1/examples/get-started/hello_world/main/hello_world_main.c"
+}
