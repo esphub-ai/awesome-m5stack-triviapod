@@ -12,7 +12,6 @@ EspHub projects and firmware examples for **M5Stack TriviaPOD** (`m5stack/trivia
 
 | Slug | Name | Boards | EspHub Project ID |
 |---|---|---|---|
-| `chip-info` | TriviaPOD Chip Info | `m5stack/triviapod` | `c7bd2326-9541-4120-a9dc-60b3c8031651` |
 
 ## Local Validation & Build
 
